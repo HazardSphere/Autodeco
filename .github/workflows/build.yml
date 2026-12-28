@@ -14,6 +14,7 @@ jobs:
       - uses: geode-sdk/build-geode-mod@main
         with:
           path: auto-deco
+          bindings-ref: 7de6aaa3fa1c4e22c55a502b8b4a41c314f29f2c
           combine: true
           target: ${{ matrix.target }}
 
